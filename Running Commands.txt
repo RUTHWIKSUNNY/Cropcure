@@ -1,0 +1,21 @@
+AgriPredict Project - Run Commands
+
+To run this project, open 3 separate terminals and run the following commands:
+
+Terminal 1: ML Service (The AI Brain)
+cd ml_service
+.\.venv\Scripts\uvicorn app:app --reload --port 8000
+
+Terminal 2: Backend Server (The API)
+cd server
+npm run dev
+
+Terminal 3: Frontend Client (The User Interface)
+cd client
+python -m http.server 3000
+
+---
+Once all 3 are running, access the project here:
+Frontend: http://localhost:3000
+Backend: http://localhost:5000
+ML Service: http://localhost:8000
